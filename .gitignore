@@ -1,1 +1,12 @@
-/target/
+# Eclipse & Java
+/bin/
+/.target/
+.classpath
+.project
+.settings/
+*.log
+*.tmp
+
+# Spring Boot / sensitive files
+src/main/resources/application.properties
+.env
